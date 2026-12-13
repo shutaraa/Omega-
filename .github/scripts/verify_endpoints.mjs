@@ -15,6 +15,7 @@ const PUBLIC_TARGETS = [
   "https://omega-shift-press.pages.dev/e4a9b2f7c1d840369285f1a3c7e0b419.txt",
   "https://fluid-paradigm-engine.pages.dev/",
   "https://paradigm-check.pages.dev/",
+  "https://k2-bouncer-api.jeremyensor187.workers.dev/health",
   "https://github.com/shutaraa/Omega-"
 ];
 

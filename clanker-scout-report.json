@@ -1,16 +1,21 @@
 {
   "clanker": "Clanker-05-Directory-Scout",
   "quota_used_from_ai_team": "0%",
-  "checked_at_utc": "2026-12-13T06:24:42.251Z",
+  "checked_at_utc": "2026-12-13T06:30:28.563Z",
   "github_billboard": {
-    "reachable": false,
-    "status": 403
+    "reachable": true,
+    "status": 200,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "pushed_at": "2026-12-13T06:29:52Z"
   },
   "directories": {
     "mcpservers_org": {
       "status": 403,
       "reachable": false,
-      "ms": 51,
+      "ms": 151,
       "note": null
     }
   },

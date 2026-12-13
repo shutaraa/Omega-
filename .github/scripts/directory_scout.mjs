@@ -19,9 +19,11 @@ async function probe(url, headers = {}) {
 }
 
 async function run() {
-  const gh = await probe("https://api.github.com/repos/shutaraa/Omega-", {
-    accept: "application/vnd.github+json"
-  });
+  const ghHeaders = { accept: "application/vnd.github+json" };
+  if (process.env.GITHUB_TOKEN) {
+    ghHeaders.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+  const gh = await probe("https://api.github.com/repos/shutaraa/Omega-", ghHeaders);
   let githubSignals = { reachable: gh.ok, status: gh.status };
   if (gh.ok) {
     try {

@@ -1,0 +1,22 @@
+{
+  "clanker": "Clanker-05-Directory-Scout",
+  "quota_used_from_ai_team": "0%",
+  "checked_at_utc": "2026-12-13T06:24:42.251Z",
+  "github_billboard": {
+    "reachable": false,
+    "status": 403
+  },
+  "directories": {
+    "mcpservers_org": {
+      "status": 403,
+      "reachable": false,
+      "ms": 51,
+      "note": null
+    }
+  },
+  "ai_discovery_files": {
+    "llms_txt_ok": true,
+    "ai_index_ok": true,
+    "feed_xml_ok": true
+  }
+}

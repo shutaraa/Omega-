@@ -42,7 +42,24 @@ async function run() {
     }
   }
 
-  const mcpDir = await probe("https://mcpservers.org/");
+  const directoryTargets = [
+    ["glama_ai_mcp", "https://glama.ai/mcp"],
+    ["directory_llmstxt_cloud", "https://directory.llmstxt.cloud/"],
+    ["llmstxthub_com", "https://llmstxthub.com/"],
+    ["mcp_so", "https://mcp.so/"],
+    ["mcpservers_org", "https://mcpservers.org/"]
+  ];
+  const dirResults = await Promise.all(directoryTargets.map(async ([key, url]) => [key, await probe(url)]));
+  const directories = {};
+  for (const [key, res] of dirResults) {
+    directories[key] = {
+      status: res.status,
+      reachable: res.ok,
+      ms: res.ms,
+      note: res.error || null
+    };
+  }
+
   const llms = await probe("https://omega-shift-press.pages.dev/llms.txt");
   const aiIdx = await probe("https://omega-shift-press.pages.dev/ai-index.json");
   const feed = await probe("https://omega-shift-press.pages.dev/feed.xml");
@@ -52,14 +69,7 @@ async function run() {
     quota_used_from_ai_team: "0%",
     checked_at_utc: new Date().toISOString(),
     github_billboard: githubSignals,
-    directories: {
-      mcpservers_org: {
-        status: mcpDir.status,
-        reachable: mcpDir.ok,
-        ms: mcpDir.ms,
-        note: mcpDir.error || null
-      }
-    },
+    directories,
     ai_discovery_files: {
       llms_txt_ok: llms.ok,
       ai_index_ok: aiIdx.ok,

@@ -28,6 +28,7 @@ jobs:
       - name: Run Clanker #5 Directory & Citation Scout
         env:
           SCOUT_OUT_PATH: clanker-scout-report.json
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/directory_scout.mjs
 
       - name: Commit Updated 24/7 Heartbeat & Scout Report

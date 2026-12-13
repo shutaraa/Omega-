@@ -1,0 +1,39 @@
+name: Clanker 24x7 Highway Watchtower and Scout
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Omega-
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Clanker #1 Watchtower & IndexNow Ping
+        env:
+          STATUS_OUT_PATH: clanker-status.json
+        run: node .github/scripts/verify_endpoints.mjs
+
+      - name: Run Clanker #5 Directory & Citation Scout
+        env:
+          SCOUT_OUT_PATH: clanker-scout-report.json
+        run: node .github/scripts/directory_scout.mjs
+
+      - name: Commit Updated 24/7 Heartbeat & Scout Report
+        run: |
+          git config user.name "Omega Shift Press Clankers"
+          git config user.email "actions@users.noreply.github.com"
+          git add clanker-status.json clanker-scout-report.json
+          git diff --cached --quiet || git commit -m "chore(clankers): 24/7 watchtower and scout heartbeat"
+          git push

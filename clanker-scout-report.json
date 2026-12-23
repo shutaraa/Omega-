@@ -1,7 +1,7 @@
 {
   "clanker": "Clanker-05-Directory-Scout",
   "quota_used_from_ai_team": "0%",
-  "checked_at_utc": "2026-12-23T11:27:51.675Z",
+  "checked_at_utc": "2026-12-23T18:58:50.669Z",
   "github_billboard": {
     "reachable": true,
     "status": 200,
@@ -9,37 +9,37 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "pushed_at": "2026-12-23T00:29:05Z"
+    "pushed_at": "2026-12-23T11:27:52Z"
   },
   "directories": {
     "glama_ai_mcp": {
       "status": 200,
       "reachable": true,
-      "ms": 459,
+      "ms": 421,
       "note": null
     },
     "directory_llmstxt_cloud": {
       "status": 200,
       "reachable": true,
-      "ms": 84,
+      "ms": 855,
       "note": null
     },
     "llmstxthub_com": {
       "status": 200,
       "reachable": true,
-      "ms": 941,
+      "ms": 1968,
       "note": null
     },
     "mcp_so": {
       "status": 403,
       "reachable": false,
-      "ms": 103,
+      "ms": 168,
       "note": null
     },
     "mcpservers_org": {
       "status": 403,
       "reachable": false,
-      "ms": 137,
+      "ms": 209,
       "note": null
     }
   },

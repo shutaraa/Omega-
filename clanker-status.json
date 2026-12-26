@@ -1,7 +1,7 @@
 {
   "clanker": "Clanker-01-Watchtower",
   "quota_used_from_ai_team": "0%",
-  "checked_at_utc": "2026-12-26T14:53:41.105Z",
+  "checked_at_utc": "2026-12-26T20:07:28.811Z",
   "tech_red_alert": false,
   "all_healthy": true,
   "failures": 0,
@@ -13,67 +13,67 @@
       "url": "https://omega-shift-press.pages.dev/",
       "status": 200,
       "ok": true,
-      "ms": 161
+      "ms": 581
     },
     {
       "url": "https://omega-shift-press.pages.dev/llms.txt",
       "status": 200,
       "ok": true,
-      "ms": 121
+      "ms": 119
     },
     {
       "url": "https://omega-shift-press.pages.dev/llms-full.txt",
       "status": 200,
       "ok": true,
-      "ms": 65
+      "ms": 75
     },
     {
       "url": "https://omega-shift-press.pages.dev/.well-known/mcp.json",
       "status": 200,
       "ok": true,
-      "ms": 39
+      "ms": 78
     },
     {
       "url": "https://omega-shift-press.pages.dev/ai-index.json",
       "status": 200,
       "ok": true,
-      "ms": 218
+      "ms": 66
     },
     {
       "url": "https://omega-shift-press.pages.dev/feed.xml",
       "status": 200,
       "ok": true,
-      "ms": 24
+      "ms": 155
     },
     {
       "url": "https://omega-shift-press.pages.dev/e4a9b2f7c1d840369285f1a3c7e0b419.txt",
       "status": 200,
       "ok": true,
-      "ms": 24
+      "ms": 68
     },
     {
       "url": "https://fluid-paradigm-engine.pages.dev/",
       "status": 200,
       "ok": true,
-      "ms": 97
+      "ms": 166
     },
     {
       "url": "https://paradigm-check.pages.dev/",
       "status": 200,
       "ok": true,
-      "ms": 113
+      "ms": 562
     },
     {
       "url": "https://k2-bouncer-api.jeremyensor187.workers.dev/health",
       "status": 200,
       "ok": true,
-      "ms": 75
+      "ms": 181
     },
     {
       "url": "https://github.com/shutaraa/Omega-",
       "status": 200,
       "ok": true,
-      "ms": 515
+      "ms": 519
     }
   ]
 }
